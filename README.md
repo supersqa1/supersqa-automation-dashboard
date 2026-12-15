@@ -1,22 +1,16 @@
 # 🚀 SuperSQA Automation Dashboard
 
-A modern, real-time **QA automation dashboard** built with Flask, HTMX, and TailwindCSS — designed to monitor CI/CD test pipelines with clean visuals, environment separation, and responsive performance.
+A **QA automation dashboard** built with Flask, HTMX, and Tailwind CSS. It shows CI/CD test results and separates staging from production.
 
-✅ Supports both **GitLab CI/CD** and **GitHub Actions**  
-✅ Live staging and production environments  
-✅ Designed for real-world QA workflows and teaching automation best practices
-
----
-
-## 🌐 Live Demos
-- **Production**: [automationdashboard.supersqa.com](http://automationdashboard.supersqa.com/)
-- **Staging**: [staging.automationdashboard.supersqa.com](http://staging.automationdashboard.supersqa.com/)
-
-> 🔒 *Note: Normally these would be password preotected but for demo/education reasons, these are open to the public*
+- Supports **GitLab CI/CD** and **GitHub Actions**
+- Uses separate staging and production configurations
+- Includes examples for practicing QA workflows
 
 ---
 
 ## 📸 Preview
+
+[Open the full-size dashboard screenshot](automationdashboard/docs/assets/dashboard-main.png) to see the layout before setting up the app.
 
 <p align="center">
   <img src="automationdashboard/docs/assets/dashboard-main.png" alt="Main Dashboard Preview" width="600"/>
@@ -89,7 +83,7 @@ Stages:
 
 Mirrors GitLab functionality using native GitHub workflows.
 
-> 💡 *The pipelines demonstrate different platform behaviors while delivering the same output — great for training comparisons.*
+> 💡 *Compare how GitLab CI/CD and GitHub Actions produce the same output.*
 
 ---
 
@@ -177,9 +171,9 @@ gunicorn -w 4 -b 0.0.0.0:9098 'automationdashboard:app'
 ## 🧑‍💻 Author
 
 Built with ❤️ by **Admas Kinfu**  
-📘 [SuperSQA.com](http://supersqa.com)  
+📘 [SuperSQA.com](https://www.supersqa.com/)
 🔧 [GitHub](https://github.com/supersqa1) · 🧪 [GitLab](https://gitlab.com/ssqagroup1)
 
 ---
 
-> ✨ *This dashboard demonstrates full-stack QA engineering skills including automation visibility, infrastructure, deployment pipelines, and modern frontend development — all in one project.*
+> ✨ *This project brings together test reporting, infrastructure, deployment pipelines, and frontend development.*
