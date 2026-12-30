@@ -10,5 +10,5 @@
         - Environment variable 'MYSQL_ROOT_PASSWORD' must be set
         - Example command: $ bash mysql_start_automationdashboard.sh prod 3308 7484689f290f
         - Example of what the actual command in the script:
-            -- $ docker run --restart unless-stopped -d --name mysql_prod_automationdashboard -v /root/projects/automation_dashboard/prod/mysql_volume=/var/lib/mysql -e MYSQL_ROOT_PASSWORD=yemukeranew -p 3308:3306 7484689f290f
+            -- For a local database, follow the repository README. Use Docker -e MYSQL_ROOT_PASSWORD to inherit a fresh value from your shell; never paste credentials into a command or commit them.
         - port and environment are required parameters. The 'environment' parameter is used to create a folder for database volume.
